@@ -1,0 +1,14 @@
+ID
+    CmakeFix
+TITLE
+    Cmake Fix
+DESCRIPTION
+    Changes CMakeLists.txt, cmd/dot/CMakeLists.txt.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    58b4fccb30c02211867e3ef364feab4ca47d92173572888845698bd780a06f9ff1d87fad825073c615405e2ca603f4c49997967b9d221dd20347d0f5194d3ab5
+ORDER
+    10
+STRIPLEVEL
+    1

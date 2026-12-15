@@ -1,0 +1,16 @@
+ID
+    Upstream-Fixes
+DATE
+    2024-03-02
+TITLE
+    Prevents giflib from installing XML files into
+DESCRIPTION
+    Prevents giflib from installing XML files into
+UPSTREAMSTATUS
+    Accepted
+CHECKSUM
+    f703d3d8803809ae46f5e352dc61fab9ec58d9b9623c68eca6e556ff4c6a9585d98de1bb4b0280fc878e414276df8d5637dd9a4d8ff3567c773e0918c028e394
+ORDER
+    10
+STRIPLEVEL
+    1

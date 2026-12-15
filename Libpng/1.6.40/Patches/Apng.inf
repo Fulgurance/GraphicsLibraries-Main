@@ -1,0 +1,14 @@
+ID
+    Apng
+TITLE
+    Apng
+DESCRIPTION
+    Changes png.h, pngget.c, pnginfo.h and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    d69ce949e068970cc9be48082d086c37531109ea4b67a262a9489799b5a348b731f6971105cf72166aacee20608c758896eb0415a830b79f328d76cacd82b1e4
+ORDER
+    10
+STRIPLEVEL
+    1
