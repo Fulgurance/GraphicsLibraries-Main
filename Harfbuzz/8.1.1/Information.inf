@@ -17,33 +17,29 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Gobject-Introspection
     description: Enable gobject-introspection support
-    active: false
     dependencies:
         @BaseLibraries-Main:Gobject-Introspection>=1.76.1
     kernelDependencies:
 
     name: Glib
     description: Enable glib support
-    active: false
     dependencies:
         @BaseLibraries-Main:Glib>=2.76.4
     kernelDependencies:
 
     name: Graphite2
     description: Enable graphite2 support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Graphite2>=1.3.14
     kernelDependencies:
 
     name: Icu
     description: Enable Icu support
-    active: false
     dependencies:
         @BaseLibraries-Main:Icu>=73.2.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
     @GraphicsLibraries-Main:FreeType

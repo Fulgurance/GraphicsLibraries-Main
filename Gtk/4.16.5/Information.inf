@@ -24,39 +24,34 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Adwaita-Icon-Theme
     description: Enable adwaita-icon-theme support
-    active: false
     dependencies:
         @IconThemes-Main:Adwaita-Icon-Theme>=44.0.0
     kernelDependencies:
 
     name: Wayland
     description: Enable wayland support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Wayland>=1.22.0
     kernelDependencies:
 
     name: Wayland-Protocols
     description: Enable wayland-protocols support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Wayland-Protocols>=1.32.0
     kernelDependencies:
 
     name: Colord
     description: Enable colord support
-    active: false
     dependencies:
         @Utilities-Main:Colord>=1.4.6
     kernelDependencies:
 
     name: Cups
     description: Enable cups support
-    active: false
     dependencies:
         @Utilities-Main:Cups>=2.4.6
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

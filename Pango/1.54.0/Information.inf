@@ -20,25 +20,22 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Cairo
     description: Enable cairo support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Cairo>=1.17.6
     kernelDependencies:
 
     name: Gobject-Introspection
     description: Enable Gobject-Introspection support required for Gnome
-    active: false
     dependencies:
         @BaseLibraries-Main:Gobject-Introspection>=1.76.1
     kernelDependencies:
 
     name: Xorg-Libraries
     description: Enable xorg libraries support
-    active: false
     dependencies:
         @XorgBase-Main:Xorg-Libraries>=0.0.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
