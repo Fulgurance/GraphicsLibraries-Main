@@ -12,6 +12,7 @@ WEBSITE
     https://www.cairographics.org
 DEPENDENCIES
         @SystemBase-Main:SystemBase>=0.2.0
+        @ProgrammingTools:Meson>=1.6.0
 KERNELDEPENDENCIES
 OPTIONS
 UNIQUEDEPENDENCIES
