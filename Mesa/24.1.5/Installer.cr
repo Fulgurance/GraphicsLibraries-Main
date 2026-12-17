@@ -90,7 +90,7 @@ class Target < ISM::Software
                                     -Drust_std=2021                                                 \
                                     -Dlibunwind=disabled",
                         path:       mainWorkDirectoryPath,
-                        environment:    {   "PATH" => "/usr/lib/llvm/#{softwareMajorVersion("@ProgrammingLanguages-Main:Llvm")}/bin:$PATH"})
+                        environment:    {   "PATH" => "${LLVM_DIR:+$LLVM_DIR/bin:}$PATH"})
     end
     
     def build

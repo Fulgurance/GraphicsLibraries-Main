@@ -20,7 +20,7 @@ class Target < ISM::Software
                                     -Dvalgrind=disabled                             \
                                     -Dlibunwind=disabled",
                         path:       mainWorkDirectoryPath,
-                        environment:    {"PATH" => "/usr/lib/llvm/#{softwareMajorVersion("@ProgrammingLanguages-Main:Llvm")}/bin:$PATH"})
+                        environment:    {"PATH" => "${LLVM_DIR:+$LLVM_DIR/bin:}$PATH"})
     end
     
     def build
