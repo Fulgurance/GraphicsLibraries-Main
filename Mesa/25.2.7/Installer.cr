@@ -87,8 +87,7 @@ class Target < ISM::Software
                                     -Dvulkan-drivers=\"#{vulkanDrivers}\"           \
                                     -Dvalgrind=disabled                             \
                                     -Dlibunwind=disabled",
-                        path:       mainWorkDirectoryPath,
-                        environment:    {   "PATH" => "${LLVM_DIR:+$LLVM_DIR/bin:}$PATH"})
+                        path:       mainWorkDirectoryPath)
     end
     
     def build

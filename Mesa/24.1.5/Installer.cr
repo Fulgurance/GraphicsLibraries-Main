@@ -89,8 +89,7 @@ class Target < ISM::Software
                                     -Dllvm=enabled                                                  \
                                     -Drust_std=2021                                                 \
                                     -Dlibunwind=disabled",
-                        path:       mainWorkDirectoryPath,
-                        environment:    {   "PATH" => "${LLVM_DIR:+$LLVM_DIR/bin:}$PATH"})
+                        path:       mainWorkDirectoryPath)
     end
     
     def build
