@@ -27,9 +27,9 @@ class Target < ISM::Software
 
         runNinjaCommand(arguments:      "install",
                         path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}"})
+                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
 
-        deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib64/libGLU.a")
+        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib64/libGLU.a")
     end
 
 end

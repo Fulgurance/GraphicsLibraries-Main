@@ -27,9 +27,9 @@ class Target < ISM::Software
 
         runNinjaCommand(arguments:      "install",
                         path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}"})
+                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
 
-        deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/tmp/at-spi-dbus-bus.service")
+        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/tmp/at-spi-dbus-bus.service")
     end
 
 end

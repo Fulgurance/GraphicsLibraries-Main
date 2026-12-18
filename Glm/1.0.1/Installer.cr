@@ -3,9 +3,9 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/include")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/include")
         copyDirectory(  path:       "#{mainWorkDirectoryPath}/glm",
-                        targetPath: "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/include/")
+                        targetPath: "#{builtSoftwareDirectoryPath}#{rootPath}/usr/include/")
     end
 
 end

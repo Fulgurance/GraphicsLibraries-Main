@@ -17,16 +17,16 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/share/doc/#{versionName}")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/share/doc/#{versionName}")
 
         copyFile(   "#{buildDirectoryPath}README",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/share/doc/#{versionName}")
+                    "#{builtSoftwareDirectoryPath}#{rootPath}/usr/share/doc/#{versionName}")
 
         copyFile(   "#{buildDirectoryPath}libpng-manual.txt",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/share/doc/#{versionName}")
+                    "#{builtSoftwareDirectoryPath}#{rootPath}/usr/share/doc/#{versionName}")
     end
 
 end

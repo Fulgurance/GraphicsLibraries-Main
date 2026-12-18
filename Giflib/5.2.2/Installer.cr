@@ -9,10 +9,10 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "PREFIX=/usr DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "PREFIX=/usr DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
-        deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/libgif.a")
+        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libgif.a")
         deleteFile("#{buildDirectoryPath}/doc/Makefile")
 
         deleteAllFilesRecursivelyFinishing( path:       "#{buildDirectoryPath}/doc",
