@@ -90,3 +90,203 @@ DESCRIPTORS
     acl:
     selinux:
         label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-composite
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-construction
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-dpi
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-fail
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-gif
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-gif-circular-table
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-icc
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-icon-serialize
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-jpeg
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-pixdata
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-randomly-modified
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-readonly-to-mutable
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-reftest
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-resource
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-save
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-scale
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-scale-two-step
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-short-gif-write
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-stream
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-threads
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
