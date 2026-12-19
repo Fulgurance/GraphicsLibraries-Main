@@ -11,10 +11,10 @@ DESCRIPTION
 WEBSITE
     https://wiki.gnome.org/Projects/LibRsvg
 DEPENDENCIES
-        @ProgrammingTools-Main:Cargo-C>=0.10.10
-        @GraphicsLibraries-Main:Gdk-Pixbuf>=2.42.12
-        @GraphicsLibraries-Main:Pango>=1.50.14(Cairo)
-        @ProgrammingLanguages-Main:Rust>=1.85.1
+    @ProgrammingTools-Main:Cargo-C>=0.10.10
+    @GraphicsLibraries-Main:Gdk-Pixbuf>=2.42.12
+    @GraphicsLibraries-Main:Pango>=1.50.14(Cairo)
+    @ProgrammingLanguages-Main:Rust>=1.85.1
 OPTIONS
     name: Gobject-Introspection
     description: Enable gobject-introspection support

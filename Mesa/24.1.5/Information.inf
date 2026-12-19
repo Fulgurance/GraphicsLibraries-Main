@@ -11,12 +11,12 @@ DESCRIPTION
 WEBSITE
     https://mesa.freedesktop.org
 DEPENDENCIES
-        @XorgBase-Main:Xorg-Libraries>=0.0.0
-        @GraphicsLibraries-Main:Libdrm>=2.4.115
-        @BaseLibraries-Main:Mako>=1.2.4
-        @GraphicsLibraries-Main:Glslang>=14.3.0
-        @BaseLibraries-Main:Ply>=3.11.0
-        @BaseLibraries-Main:Opencl-Icd-Loader>=0.0.0-20241024
+    @XorgBase-Main:Xorg-Libraries>=0.0.0
+    @GraphicsLibraries-Main:Libdrm>=2.4.115
+    @BaseLibraries-Main:Mako>=1.2.4
+    @GraphicsLibraries-Main:Glslang>=14.3.0
+    @BaseLibraries-Main:Ply>=3.11.0
+    @BaseLibraries-Main:Opencl-Icd-Loader>=0.0.0-20241024
 OPTIONS
     name: Gallium-Driver-R300
     description: Enable gallium support for driver r300

@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://github.com/silnrsi/graphite
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.21.2
+    @ProgrammingTools-Main:Cmake>=3.21.2

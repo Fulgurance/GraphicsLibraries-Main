@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://www.cairographics.org/
 DEPENDENCIES
-        @GraphicsLibraries-Main:Libpng>=1.6.40
-        @GraphicsLibraries-Main:Pixman>=0.42.2
+    @GraphicsLibraries-Main:Libpng>=1.6.40
+    @GraphicsLibraries-Main:Pixman>=0.42.2
 OPTIONS
     name: Xorg-Libraries
     description: Enable xorg-libraries support

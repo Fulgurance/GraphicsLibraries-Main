@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://www.freedesktop.org/software/fontconfig
 DEPENDENCIES
-        @GraphicsLibraries-Main:FreeType>=2.13.1
-        @Utilities-Main:Gperf>=3.1.0
+    @GraphicsLibraries-Main:FreeType>=2.13.1
+    @Utilities-Main:Gperf>=3.1.0

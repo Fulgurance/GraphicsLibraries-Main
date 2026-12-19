@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://sourceforge.net/projects/giflib/
 DEPENDENCIES
-        @Xml-Main:Xmlto>=0.0.28
+    @Xml-Main:Xmlto>=0.0.28

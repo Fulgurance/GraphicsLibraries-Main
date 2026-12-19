@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://poppler.freedesktop.org/
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @GraphicsLibraries-Main:Fontconfig>=2.14.2
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @GraphicsLibraries-Main:Fontconfig>=2.14.2
 OPTIONS
     name: Boost
     description: Enable boost support

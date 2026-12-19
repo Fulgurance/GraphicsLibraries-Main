@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KhronosGroup/Vulkan-Loader
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @GraphicsLibraries-Main:Vulkan-Headers>=1.4.307
-        @GraphicsLibraries-Main:Wayland>=1.22.0
-        @XorgBase-Main:Xorg-Libraries>=0.0.0
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @GraphicsLibraries-Main:Vulkan-Headers>=1.4.307
+    @GraphicsLibraries-Main:Wayland>=1.22.0
+    @XorgBase-Main:Xorg-Libraries>=0.0.0

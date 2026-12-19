@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://gitlab.gnome.org/GNOME/at-spi2-atk
 DEPENDENCIES
-        @GraphicsLibraries-Main:At-Spi2-Core>=2.40.3
-        @GraphicsLibraries-Main:Atk>=2.36.0
+    @GraphicsLibraries-Main:At-Spi2-Core>=2.40.3
+    @GraphicsLibraries-Main:Atk>=2.36.0

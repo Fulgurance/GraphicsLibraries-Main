@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://wayland.freedesktop.org
 DEPENDENCIES
-        @BaseLibraries-Main:Libxml2>=2.10.4
+    @BaseLibraries-Main:Libxml2>=2.10.4

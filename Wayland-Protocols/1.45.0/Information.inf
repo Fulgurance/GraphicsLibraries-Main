@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://wayland.freedesktop.org
 DEPENDENCIES
-        @GraphicsLibraries-Main:Wayland>=1.22.0
+    @GraphicsLibraries-Main:Wayland>=1.22.0

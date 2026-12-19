@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/wayland/weston
 DEPENDENCIES
-        @GraphicsLibraries-Main:Wayland>=1.24.0
-        @Utilities-Main:Seatd>=0.9.1
+    @GraphicsLibraries-Main:Wayland>=1.24.0
+    @Utilities-Main:Seatd>=0.9.1
 OPTIONS
     name: Libwebp
     description: Enable libwebp support

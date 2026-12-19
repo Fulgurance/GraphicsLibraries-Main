@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://github.com/harfbuzz/harfbuzz
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
-        @GraphicsLibraries-Main:FreeType>=2.13.1
+    @SystemBase-Main:SystemBase>=0.2.0
+    @GraphicsLibraries-Main:FreeType>=2.13.1
 OPTIONS
     name: Gobject-Introspection
     description: Enable gobject-introspection support

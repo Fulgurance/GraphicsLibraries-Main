@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://sourceforge.net/projects/libjpeg-turbo/
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Cmake>=3.27.2

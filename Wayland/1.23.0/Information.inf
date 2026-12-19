@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://wayland.freedesktop.org
 DEPENDENCIES
-        @BaseLibraries-Main:Libxml2>=2.10.4
-        @ProgrammingTools-Main:Ninja>=1.12.0
+    @BaseLibraries-Main:Libxml2>=2.10.4
+    @ProgrammingTools-Main:Ninja>=1.12.0

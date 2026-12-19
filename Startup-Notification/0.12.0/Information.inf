@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://freedesktop.org/wiki/Software/startup-notification/
 DEPENDENCIES
-        @XorgBase-Main:Xorg-Libraries>=0.1.0
-        @XorgBase-Main:Xcb-Util>=0.4.0
+    @XorgBase-Main:Xorg-Libraries>=0.1.0
+    @XorgBase-Main:Xcb-Util>=0.4.0

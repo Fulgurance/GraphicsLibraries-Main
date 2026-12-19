@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.com/libtiff/libtiff
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Cmake>=3.27.2
 OPTIONS
     name: Freeglut
     description: Enable freeglut support

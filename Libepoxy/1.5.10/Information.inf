@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://github.com/anholt/libepoxy
 DEPENDENCIES
-        @GraphicsLibraries-Main:Mesa>=23.1.6
+    @GraphicsLibraries-Main:Mesa>=23.1.6
