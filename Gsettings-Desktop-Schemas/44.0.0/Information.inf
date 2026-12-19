@@ -12,8 +12,3 @@ WEBSITE
     https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas
 DEPENDENCIES
         @BaseLibraries-Main:Gobject-Introspection>=1.76.1
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

@@ -13,26 +13,18 @@ WEBSITE
 DEPENDENCIES
         @GraphicsLibraries-Main:Libpng>=1.6.40
         @GraphicsLibraries-Main:Pixman>=0.42.2
-KERNELDEPENDENCIES
 OPTIONS
     name: Xorg-Libraries
     description: Enable xorg-libraries support
     dependencies:
         @XorgBase-Main:Xorg-Libraries>=0.0.0
-    kernelDependencies:
 
     name: Fontconfig
     description: Enable fontconfig support
     dependencies:
         @GraphicsLibraries-Main:Fontconfig>=2.14.2
-    kernelDependencies:
 
     name: Glib
     description: Enable glib support
     dependencies:
         @BaseLibraries-Main:Glib>=2.76.4
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

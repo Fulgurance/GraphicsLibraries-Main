@@ -12,8 +12,3 @@ WEBSITE
     https://sourceforge.net/projects/libjpeg-turbo/
 DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

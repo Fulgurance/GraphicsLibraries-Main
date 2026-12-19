@@ -15,15 +15,10 @@ DEPENDENCIES
         @GraphicsLibraries-Main:Gdk-Pixbuf>=2.42.12
         @GraphicsLibraries-Main:Pango>=1.50.14(Cairo)
         @ProgrammingLanguages-Main:Rust>=1.85.1
-KERNELDEPENDENCIES
 OPTIONS
     name: Gobject-Introspection
     description: Enable gobject-introspection support
     dependencies:
         @BaseLibraries-Main:Gobject-Introspection>=1.76.1
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
 ALLOWCODEPENDENCIES
     @GraphicsLibraries-Main:Gdk-Pixbuf

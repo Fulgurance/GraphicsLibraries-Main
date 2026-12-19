@@ -12,8 +12,3 @@ WEBSITE
     https://github.com/fukuchi/libqrencode
 DEPENDENCIES
         @GraphicsLibraries-Main:Libpng>=1.6.37
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
