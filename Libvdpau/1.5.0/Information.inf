@@ -9,4 +9,4 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/vdpau/libvdpau
 DEPENDENCIES
-    @XorgBase-Main:Xorg-Libraries>=0.0.0
+    @XorgBase-Main:LibX11>=1.8.6

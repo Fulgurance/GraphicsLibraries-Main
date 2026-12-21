@@ -9,5 +9,6 @@ DESCRIPTION
 WEBSITE
     https://www.x.org
 DEPENDENCIES
+    @XorgBase-Main:Xtrans>=1.5.0
     @XorgBase-Main:LibIce>=1.1.1
     @XorgBase-Main:Xorgproto>=0.0.0-20230201

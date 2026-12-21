@@ -11,8 +11,14 @@ WEBSITE
 DEPENDENCIES
     @Utilities-Main:Dbus>=1.14.8
     @BaseLibraries-Main:Glib>=2.76.4
-    @XorgBase-Main:Xorg-Libraries>=0.0.0
 OPTIONS
+    name: X11
+    description: Build accessibility support for X11 input and events
+    dependencies:
+        @XorgBase-Main:LibX11>=1.8.6
+        @XorgBase-Main:LibXi>=1.8.1
+        @XorgBase-Main:LibXtst>=1.2.4
+
     name: Gobject-Introspection
     description: Enable gobject-introspection support
     dependencies:

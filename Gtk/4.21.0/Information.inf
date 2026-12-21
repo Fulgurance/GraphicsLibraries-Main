@@ -9,12 +9,21 @@ DESCRIPTION
 WEBSITE
     https://www.gtk.org/
 DEPENDENCIES
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXrender>=0.9.11
+    @XorgBase-Main:LibXi>=1.8.1
+    @XorgBase-Main:LibXext>=1.3.5
+    @XorgBase-Main:LibXrandr>=1.5.3
+    @XorgBase-Main:LibXcursor>=1.2.1
+    @XorgBase-Main:LibXdamage>=1.1.6
+    @XorgBase-Main:LibXfixes>=6.0.1
+    @XorgBase-Main:LibXinerama>=1.1.5
     @GraphicsLibraries-Main:At-Spi2-Core>=2.48.3
     @GraphicsLibraries-Main:Gdk-Pixbuf>=2.42.10
     @GraphicsLibraries-Main:Libepoxy>=1.5.10
-    @GraphicsLibraries-Main:Pango>=1.50.14
+    @GraphicsLibraries-Main:Pango>=1.50.14(Cairo)
     @GraphicsLibraries-Main:Graphene>=1.10.8
-    @GraphicsLibraries-Main:Cairo>=1.17.6(Glib,Xorg-Libraries)
+    @GraphicsLibraries-Main:Cairo>=1.17.6(Glib,X11)
     @GraphicsLibraries-Main:Harfbuzz>=10.1.0(Glib)
     @XorgBase-Main:Libxkbcommon>=1.5.0
     @MultimediaLibraries-Main:Gstreamer>=1.26.1(Base,Good,Bad,Ugly)

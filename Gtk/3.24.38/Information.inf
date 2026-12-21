@@ -9,11 +9,16 @@ DESCRIPTION
 WEBSITE
     https://www.gtk.org/
 DEPENDENCIES
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXrender>=0.9.11
+    @XorgBase-Main:LibXi>=1.8.1
+    @XorgBase-Main:LibXext>=1.3.5
+    @XorgBase-Main:LibXrandr>=1.5.3
     @GraphicsLibraries-Main:At-Spi2-Core>=2.48.3
     @GraphicsLibraries-Main:Gdk-Pixbuf>=2.42.10
     @GraphicsLibraries-Main:Libepoxy>=1.5.10
-    @GraphicsLibraries-Main:Pango>=1.50.14(Gobject-Introspection)
-    @GraphicsLibraries-Main:Cairo>=1.17.6(Glib,Xorg-Libraries)
+    @GraphicsLibraries-Main:Pango>=1.50.14(Cairo,Gobject-Introspection)
+    @GraphicsLibraries-Main:Cairo>=1.17.6(Glib,X11)
     @XorgBase-Main:Libxkbcommon>=1.5.0
 OPTIONS
     name: Adwaita-Icon-Theme
