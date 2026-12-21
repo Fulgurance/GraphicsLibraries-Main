@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     Wayland
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Replacement for the X11 window system protocol and architecture
+    Defines communication between graphical clients and a Wayland display compositor.
 WEBSITE
     https://wayland.freedesktop.org
 DEPENDENCIES

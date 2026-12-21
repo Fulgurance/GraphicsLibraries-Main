@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     Zxing-Cpp
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    C++ port of ZXing
+    Reads and generates common barcode formats through a portable C++ interface.
 WEBSITE
     https://github.com/zxing-cpp/zxing-cpp
 DEPENDENCIES

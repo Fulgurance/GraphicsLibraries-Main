@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     Assimp
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Library to load various 3d file formats into a shared, in-memory imediate format
+    Imports common 3D model formats into a uniform representation for graphics applications.
 WEBSITE
     https://github.com/assimp/assimp
 DEPENDENCIES

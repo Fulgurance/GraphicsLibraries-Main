@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     Libnotify
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Send desktop notifications
+    Sends desktop notifications from applications to the current notification service.
 WEBSITE
     https://github.com/GNOME/libnotify
 DEPENDENCIES

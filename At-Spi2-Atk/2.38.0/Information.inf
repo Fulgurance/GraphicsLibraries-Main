@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     At-Spi2-Atk
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Assistive Technology Service Provider Interface
+    Bridges ATK accessibility information to the desktop assistive technology service.
 WEBSITE
     https://gitlab.gnome.org/GNOME/at-spi2-atk
 DEPENDENCIES

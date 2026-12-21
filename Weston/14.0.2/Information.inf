@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     Weston
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    A lightweight and functional Wayland compositor
+    Runs a reference Wayland compositor for desktop, embedded and testing environments.
 WEBSITE
     https://gitlab.freedesktop.org/wayland/weston
 DEPENDENCIES

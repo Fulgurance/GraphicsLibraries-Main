@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     Glu
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Mesa OpenGL utility library
+    Adds tessellation, projection and other utility routines to OpenGL applications.
 WEBSITE
     https://gitlab.freedesktop.org/mesa/glu
 DEPENDENCIES

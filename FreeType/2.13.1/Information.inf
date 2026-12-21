@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     FreeType
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Freely available software library to render fonts written in C
+    Loads font outlines and rasterises glyphs for display at different sizes and resolutions.
 WEBSITE
     https://freetype.org/
 DEPENDENCIES

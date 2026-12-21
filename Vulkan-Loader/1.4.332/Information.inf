@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     Vulkan-Loader
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Vulkan Loader
+    Routes Vulkan calls from applications to graphics drivers and optional API layers.
 WEBSITE
     https://github.com/KhronosGroup/Vulkan-Loader
 DEPENDENCIES

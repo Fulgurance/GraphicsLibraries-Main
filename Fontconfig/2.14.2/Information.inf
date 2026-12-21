@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     Fontconfig
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Library for configuring and customizing font access
+    Discovers installed fonts and matches application requests to available typefaces.
 WEBSITE
     https://www.freedesktop.org/software/fontconfig
 DEPENDENCIES

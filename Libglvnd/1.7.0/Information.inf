@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     Libglvnd
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    The GL Vendor-Neutral Dispatch library
+    Routes OpenGL calls to the appropriate graphics vendor library on multi-GPU systems.
 WEBSITE
     https://gitlab.freedesktop.org/glvnd/libglvnd/
 DEPENDENCIES

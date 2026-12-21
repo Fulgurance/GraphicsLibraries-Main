@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     Atk
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    The Accessibility Toolkit
+    Describes user interface elements to screen readers and other accessibility tools.
 WEBSITE
     https://gitlab.gnome.org/GNOME/atk
 DEPENDENCIES

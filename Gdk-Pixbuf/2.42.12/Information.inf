@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     Gdk-Pixbuf
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    The Accessibility Toolkit
+    Loads, scales and transforms images for applications using the GObject framework.
 WEBSITE
     https://github.com/GNOME/gdk-pixbuf
 DEPENDENCIES

@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     Pango
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Library for laying out and rendering of text with an emphasis on internationalization
+    Lays out multilingual text and prepares shaped glyphs for graphical display.
 WEBSITE
     https://gitlab.gnome.org/GNOME/pango/
 DEPENDENCIES

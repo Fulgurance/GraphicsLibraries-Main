@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     WxWidgets
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Cross-Platform C++ GUI Library
+    Builds portable graphical applications in C++ using native controls on each platform.
 WEBSITE
     https://github.com/wxWidgets/wxWidgets
 DEPENDENCIES

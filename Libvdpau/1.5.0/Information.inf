@@ -1,5 +1,3 @@
-PORT
-    GraphicsLibraries-Main
 NAME
     Libvdpau
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Video Decode and Presentation API for UNIX
+    Dispatches video decoding and presentation requests to VDPAU hardware drivers.
 WEBSITE
     https://gitlab.freedesktop.org/vdpau/libvdpau
 DEPENDENCIES
