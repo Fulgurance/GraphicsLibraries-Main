@@ -14,23 +14,23 @@ class Target < ISM::Software
                                     --buildtype=release                                                 \
                                     -Dgtk_doc=false                                                     \
                                     -Dman=false                                                         \
-                                    -Dintrospection=#{option("Introspection") ? "enabled" : "disabled"} \
+                                    -Dintrospection=#{option(name: "Introspection") ? "enabled" : "disabled"} \
                                     ..",
-                        path:   buildDirectoryPath)
+                        path:   buildPath)
     end
 
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
 end

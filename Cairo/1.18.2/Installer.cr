@@ -18,7 +18,7 @@ class Target < ISM::Software
 
         platformOptions = Default::Disabled
 
-        if option(Default::Feature)
+        if option(name: Default::Feature)
             platformOptions = Default::Enabled
         end
 
@@ -28,7 +28,7 @@ class Target < ISM::Software
                                     --prefix=/usr                           \
                                     --buildtype=release                     \
                                     #{platformOptions}",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -36,7 +36,7 @@ class Target < ISM::Software
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -45,8 +45,8 @@ class Target < ISM::Software
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end

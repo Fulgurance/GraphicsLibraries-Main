@@ -13,29 +13,29 @@ class Target < ISM::Software
                                     --prefix=/usr                           \
                                     --buildtype=release                     \
                                     --wrap-mode=nofallback                  \
-                                    -Dintrospection=#{option("Gobject-Introspection") ? "enabled" : "disabled"} \
+                                    -Dintrospection=#{option(name: "Gobject-Introspection") ? "enabled" : "disabled"} \
                                     -Dman=false",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     end
     
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
     def install
         super
 
-        runGdkPixbufQueryLoadersCommand("--update-cache")
+        runGdkPixbufQueryLoadersCommand(arguments: "--update-cache")
     end
 
 end

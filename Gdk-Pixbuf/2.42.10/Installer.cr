@@ -14,27 +14,27 @@ class Target < ISM::Software
                                     --buildtype=release                     \
                                     --wrap-mode=nofallback                  \
                                     -Dman=false",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     end
     
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
     def install
         super
 
-        runGdkPixbufQueryLoadersCommand("--update-cache")
+        runGdkPixbufQueryLoadersCommand(arguments: "--update-cache")
     end
 
 end

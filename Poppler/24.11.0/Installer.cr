@@ -10,28 +10,28 @@ class Target < ISM::Software
 
         runCmakeCommand(arguments:  "-DCMAKE_BUILD_TYPE=Release                                                         \
                                     -DCMAKE_INSTALL_PREFIX=/usr                                                         \
-                                    -DTESTDATADIR=$PWD/testfiles                                                        \
-                                    -DENABLE_LIBOPENJPEG:STRING=#{option("Openjpeg") ? "openjpeg2" : "none"}            \
+                                    -DTESTDATADIR=#{buildPath}/testfiles                                                        \
+                                    -DENABLE_LIBOPENJPEG:STRING=#{option(name: "Openjpeg") ? "openjpeg2" : "none"}            \
                                     -DENABLE_UNSTABLE_API_ABI_HEADERS=ON                                                \
-                                    -DENABLE_GOBJECT_INTROSPECTION=#{option("Gobject-Introspection") ? "ON" : "OFF"}    \
+                                    -DENABLE_GOBJECT_INTROSPECTION=#{option(name: "Gobject-Introspection") ? "ON" : "OFF"}    \
                                     -DENABLE_QT6=ON                                                                     \
-                                    -DENABLE_GPGME=#{option("Gpgme") ? "ON" : "OFF"}                                    \
-                                    -DENABLE_LIBTIFF=#{option("Libtiff") ? "ON" : "OFF"}                                \
+                                    -DENABLE_GPGME=#{option(name: "Gpgme") ? "ON" : "OFF"}                                    \
+                                    -DENABLE_LIBTIFF=#{option(name: "Libtiff") ? "ON" : "OFF"}                                \
                                     ..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} prefix=/usr install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} prefix=/usr install",
+                    path:       buildPath)
     end
 
 end

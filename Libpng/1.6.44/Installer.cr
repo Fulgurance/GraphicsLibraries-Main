@@ -3,30 +3,30 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr  \
+        runConfigureCommand(arguments:  "--prefix=/usr  \
                                     --disable-static",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/share/doc/#{versionName}")
+        createDirectory(path: "#{stagedPath}/usr/share/doc/#{versionName}")
 
-        copyFile(   "#{buildDirectoryPath}README",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}/usr/share/doc/#{versionName}")
+        copyFile(   path: "#{buildPath}README",
+                    targetPath: "#{stagedPath}/usr/share/doc/#{versionName}")
 
-        copyFile(   "#{buildDirectoryPath}libpng-manual.txt",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}/usr/share/doc/#{versionName}")
+        copyFile(   path: "#{buildPath}libpng-manual.txt",
+                    targetPath: "#{stagedPath}/usr/share/doc/#{versionName}")
     end
 
 end

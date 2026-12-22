@@ -13,23 +13,23 @@ class Target < ISM::Software
                                     --prefix=/usr                                                   \
                                     --buildtype=release                                             \
                                     -Dfreetype=enabled                                              \
-                                    -Dgraphite2=#{option("Graphite2") ? "enabled" : "disabled" }    \
+                                    -Dgraphite2=#{option(name: "Graphite2") ? "enabled" : "disabled" }    \
                                     -Ddocs=disabled",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     end
     
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
 end

@@ -12,20 +12,20 @@ class Target < ISM::Software
                                     -DCMAKE_INSTALL_PREFIX=/usr \
                                     -DENABLE_OPT=0              \
                                     ..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} prefix=/usr install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} prefix=/usr install",
+                    path:       buildPath)
     end
 
 end

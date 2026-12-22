@@ -16,8 +16,8 @@ class Target < ISM::Software
         @buildDirectory = true
         super
 
-        fileDeleteLine("#{mainWorkDirectoryPath}meson.build",92)
-        fileDeleteLine("#{mainWorkDirectoryPath}meson.build",134)
+        deleteFileLine(path: "#{sourcePath}/meson.build",lineNumber: 92)
+        deleteFileLine(path: "#{sourcePath}/meson.build",lineNumber: 134)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -27,19 +27,19 @@ class Target < ISM::Software
 
         cairoMode = Default::CairoDisabled
 
-        if option(Default::Cairo)
+        if option(name: Default::Cairo)
             cairoMode = Default::CairoEnabled
         end
 
         gobjectIntrospectionMode = Default::GobjectIntrospectionDisabled
 
-        if option(Default::GobjectIntrospection)
+        if option(name: Default::GobjectIntrospection)
             gobjectIntrospectionMode = Default::GobjectIntrospectionEnabled
         end
 
         platformOptions = Default::Disabled
 
-        if option(Default::Feature)
+        if option(name: Default::Feature)
             platformOptions = Default::Enabled
         end
 
@@ -52,7 +52,7 @@ class Target < ISM::Software
                                     --wrap-mode=nofallback                                                          \
                                     -Dcairo=#{cairoMode}                                                            \
                                     -Dintrospection=#{gobjectIntrospectionMode}",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -60,7 +60,7 @@ class Target < ISM::Software
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -69,8 +69,8 @@ class Target < ISM::Software
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end

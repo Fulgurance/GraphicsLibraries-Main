@@ -12,28 +12,28 @@ class Target < ISM::Software
                                     #{@buildDirectoryNames["MainBuild"]}                                                \
                                     --prefix=/usr                                                                       \
                                     --buildtype=release                                                                 \
-                                    -Dintrospection=#{option("Gobject-Introspection") ? "enabled" : "disabled"}         \
-                                    -Dmedia-gstreamer=#{option("Gstreamer") ? "enabled" : "disabled"}                   \
+                                    -Dintrospection=#{option(name: "Gobject-Introspection") ? "enabled" : "disabled"}         \
+                                    -Dmedia-gstreamer=#{option(name: "Gstreamer") ? "enabled" : "disabled"}                   \
                                     -Dbuild-demos=false                                                                 \
                                     -Dbuild-testsuite=false                                                             \
                                     -Dbuild-examples=false                                                              \
                                     -Dbuild-tests=false                                                                 \
                                     -Dvulkan=disabled",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     end
 
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
 end

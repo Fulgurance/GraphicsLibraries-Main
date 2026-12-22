@@ -3,19 +3,19 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "PREFIX=/usr DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "PREFIX=/usr DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libgif.a")
-        deleteFile("#{buildDirectoryPath}/doc/Makefile")
+        deleteFile(path: "#{stagedPath}usr/lib/libgif.a")
+        deleteFile(path: "#{buildPath}/doc/Makefile")
 
-        deleteAllFilesRecursivelyFinishing( path:       "#{buildDirectoryPath}/doc",
+        deleteMatchingFiles( path:       "#{buildPath}/doc",
                                             extensions: ["1","xml"])
     end
 

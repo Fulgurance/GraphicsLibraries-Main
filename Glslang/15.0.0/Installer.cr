@@ -13,20 +13,20 @@ class Target < ISM::Software
                                     -DENABLE_OPT=0              \
                                     -DALLOW_EXTERNAL_SPIRV_TOOLS=ON \
                                     ..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} prefix=/usr install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} prefix=/usr install",
+                    path:       buildPath)
     end
 
 end

@@ -5,62 +5,62 @@ class Target < ISM::Software
         super
     end
     
-    def getSelectedGalliumDrivers
+    def helperSelectedGalliumDrivers
         galliumDrivers = String.new
 
-        if option("Gallium-Driver-R300")
+        if option(name: "Gallium-Driver-R300")
             galliumDrivers += "r300,"
         end
-        if option("Gallium-Driver-R600")
+        if option(name: "Gallium-Driver-R600")
             galliumDrivers += "r600,"
         end
-        if option("Gallium-Driver-Radeonsi")
+        if option(name: "Gallium-Driver-Radeonsi")
             galliumDrivers += "radeonsi,"
         end
-        if option("Gallium-Driver-Nouveau")
+        if option(name: "Gallium-Driver-Nouveau")
             galliumDrivers += "nouveau,"
         end
-        if option("Gallium-Driver-Virgl")
+        if option(name: "Gallium-Driver-Virgl")
             galliumDrivers += "virgl,"
         end
-        if option("Gallium-Driver-Svga")
+        if option(name: "Gallium-Driver-Svga")
             galliumDrivers += "svga,"
         end
-        if option("Gallium-Driver-Swrast")
+        if option(name: "Gallium-Driver-Swrast")
             galliumDrivers += "swrast,"
         end
-        if option("Gallium-Driver-Iris")
+        if option(name: "Gallium-Driver-Iris")
             galliumDrivers += "iris,"
         end
-        if option("Gallium-Driver-Crocus")
+        if option(name: "Gallium-Driver-Crocus")
             galliumDrivers += "crocus,"
         end
-        if option("Gallium-Driver-I915")
+        if option(name: "Gallium-Driver-I915")
             galliumDrivers += "i915,"
         end
-        if option("Gallium-Driver-Zink")
+        if option(name: "Gallium-Driver-Zink")
             galliumDrivers += "zink,"
         end
 
         return galliumDrivers[0..-2]
     end
 
-    def getSelectedVulkanDrivers
+    def helperSelectedVulkanDrivers
         vulkanDrivers = String.new
 
-        if option("Vulkan-Driver-Amd")
+        if option(name: "Vulkan-Driver-Amd")
             vulkanDrivers += "amd,"
         end
-        if option("Vulkan-Driver-Intel")
+        if option(name: "Vulkan-Driver-Intel")
             vulkanDrivers += "intel,"
         end
-        if option("Vulkan-Driver-Intel-Hasvk")
+        if option(name: "Vulkan-Driver-Intel-Hasvk")
             vulkanDrivers += "radeonsi,"
         end
-        if option("Vulkan-Driver-Nouveau")
+        if option(name: "Vulkan-Driver-Nouveau")
             vulkanDrivers += "nouveau,"
         end
-        if option("Vulkan-Driver-Swrast")
+        if option(name: "Vulkan-Driver-Swrast")
             vulkanDrivers += "swrast,"
         end
 
@@ -70,8 +70,8 @@ class Target < ISM::Software
     def configure
         super
 
-        galliumDrivers = getSelectedGalliumDrivers
-        vulkanDrivers = getSelectedVulkanDrivers
+        galliumDrivers = helperSelectedGalliumDrivers
+        vulkanDrivers = helperSelectedVulkanDrivers
 
         runMesonCommand(arguments:  "setup                                          \
                                     --reconfigure                                   \
@@ -84,26 +84,26 @@ class Target < ISM::Software
                                     -Dvulkan-drivers=\"#{vulkanDrivers}\"           \
                                     -Dvalgrind=disabled                             \
                                     -Dintel-clc=enabled                                             \
-                                    -Dinstall-intel-clc=#{option("Intel-Clc") ? "true" : "false"}   \
+                                    -Dinstall-intel-clc=#{option(name: "Intel-Clc") ? "true" : "false"}   \
                                     -Dgallium-rusticl=false                                          \
                                     -Dllvm=enabled                                                  \
                                     -Drust_std=2021                                                 \
                                     -Dlibunwind=disabled",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     end
     
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
 end

@@ -13,24 +13,24 @@ class Target < ISM::Software
                                     #{@buildDirectoryNames["MainBuild"]}                    \
                                     --prefix=/usr                                           \
                                     --buildtype=release                                     \
-                                    -Dimage-webp=#{option("Libwebp") ? "true" : "false"}    \
+                                    -Dimage-webp=#{option(name: "Libwebp") ? "true" : "false"}    \
                                     -Dbackend-rdp=false                                     \
                                     -Dbackend-vnc=false",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     end
     
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
 end

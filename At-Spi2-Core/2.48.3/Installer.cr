@@ -18,7 +18,7 @@ class Target < ISM::Software
 
         platformOptions = Default::Disabled
 
-        if option(Default::Feature)
+        if option(name: Default::Feature)
             platformOptions = Default::Enabled
         end
 
@@ -28,7 +28,7 @@ class Target < ISM::Software
                                     --buildtype=release     \
                                     -Dsystemd_user_dir=/tmp \
                                     ..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -36,7 +36,7 @@ class Target < ISM::Software
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -45,10 +45,10 @@ class Target < ISM::Software
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
 
-        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/tmp/at-spi-dbus-bus.service")
+        deleteFile(path: "#{stagedPath}/tmp/at-spi-dbus-bus.service")
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end

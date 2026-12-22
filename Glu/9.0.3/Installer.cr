@@ -13,23 +13,23 @@ class Target < ISM::Software
                                     --prefix=/usr                           \
                                     -Dgl_provider=gl                        \
                                     --buildtype=release",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     end
     
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
 
-        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib64/libGLU.a")
+        deleteFile(path: "#{stagedPath}/usr/lib64/libGLU.a")
     end
 
 end

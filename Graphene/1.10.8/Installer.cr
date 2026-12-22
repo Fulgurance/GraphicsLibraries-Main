@@ -13,22 +13,22 @@ class Target < ISM::Software
                                     #{@buildDirectoryNames["MainBuild"]}                                            \
                                     --prefix=/usr                                                                   \
                                     --buildtype=release                                                             \
-                                    -Dintrospection=#{option("Gobject-Instrospection") ? "enabled" : "disabled"}",
-                        path:       mainWorkDirectoryPath)
+                                    -Dintrospection=#{option(name: "Gobject-Instrospection") ? "enabled" : "disabled"}",
+                        path:       sourcePath)
     end
     
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
 end

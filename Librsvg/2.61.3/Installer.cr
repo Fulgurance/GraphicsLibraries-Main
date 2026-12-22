@@ -11,16 +11,16 @@ class Target < ISM::Software
         runMesonCommand(arguments:  "setup --reconfigure    \
                                     --prefix=/usr           \
                                     --buildtype=release     \
-                                    -Dintrospection=#{option("Gobject-Introspection") ? "enabled" : "disabled"} ",
-                        path:       buildDirectoryPath)
+                                    -Dintrospection=#{option(name: "Gobject-Introspection") ? "enabled" : "disabled"} ",
+                        path:       buildPath)
     end
     
     def build
         super
 
-        usingGlibc = component("C-Library") == "Glibc"
+        usingGlibc = component(name: "C-Library") == "Glibc"
 
-        runNinjaCommand(path: buildDirectoryPath,
+        runNinjaCommand(path: buildPath,
                         environment:    {"RUSTFLAGS" => (usingGlibc ? "" : "-C target-feature=-crt-static")})
     end
     
@@ -28,8 +28,8 @@ class Target < ISM::Software
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
 end

@@ -12,32 +12,32 @@ class Target < ISM::Software
                                     #{@buildDirectoryNames["MainBuild"]}                                                \
                                     --prefix=/usr                                                                       \
                                     --buildtype=release                                                                 \
-                                    -Dintrospection=#{option("Gobject-Introspection") ? "true" : "false"}               \
+                                    -Dintrospection=#{option(name: "Gobject-Introspection") ? "true" : "false"}               \
                                     -Dman=true                                                                          \
                                     -Dtests=false                                                                       \
                                     -Dbroadway_backend=true",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     end
 
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
     def deploy
         super
 
-        runGtkQueryImmodules3Command("--update-cache")
-        runGlibCompileSchemasCommand("/usr/share/glib-2.0/schemas")
+        runGtkQueryImmodules3Command(arguments: "--update-cache")
+        runGlibCompileSchemasCommand(arguments: "/usr/share/glib-2.0/schemas")
     end
 
 end

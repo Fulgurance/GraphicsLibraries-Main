@@ -21,13 +21,13 @@ class Target < ISM::Software
 
         gobjectIntrospectionMode = Default::GobjectIntrospectionDisabled
 
-        if option(Default::GobjectIntrospection)
+        if option(name: Default::GobjectIntrospection)
             gobjectIntrospectionMode = Default::GobjectIntrospectionEnabled
         end
 
         platformOptions = Default::Disabled
 
-        if option(Default::Feature)
+        if option(name: Default::Feature)
             platformOptions = Default::Enabled
         end
 
@@ -38,7 +38,7 @@ class Target < ISM::Software
                                     -Dsystemd_user_dir=/tmp \
                                     -Dintrospection=#{gobjectIntrospectionMode} \
                                     ..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -46,7 +46,7 @@ class Target < ISM::Software
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -55,10 +55,10 @@ class Target < ISM::Software
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
 
-        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/tmp/at-spi-dbus-bus.service")
+        deleteFile(path: "#{stagedPath}/tmp/at-spi-dbus-bus.service")
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
