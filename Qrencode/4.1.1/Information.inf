@@ -10,3 +10,13 @@ WEBSITE
     https://github.com/fukuchi/libqrencode
 DEPENDENCIES
     @GraphicsLibraries-Main:Libpng>=1.6.37
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr
+    phases: Configure

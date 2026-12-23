@@ -73,7 +73,7 @@ class Target < ISM::Software
         galliumDrivers = helperSelectedGalliumDrivers
         vulkanDrivers = helperSelectedVulkanDrivers
 
-        runMesonCommand(arguments:  "setup                                          \
+        runMesonCommand(arguments:  "setup --wrap-mode=nofallback                                          \
                                     --reconfigure                                   \
                                     #{@buildDirectoryNames["MainBuild"]}            \
                                     --prefix=/usr                                   \

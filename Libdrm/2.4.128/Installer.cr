@@ -22,7 +22,7 @@ class Target < ISM::Software
             platformOptions = Default::Enabled
         end
 
-        runMesonCommand(arguments:  "setup --reconfigure    \
+        runMesonCommand(arguments:  "setup --wrap-mode=nofallback --reconfigure    \
                                     --prefix=/usr           \
                                     #{platformOptions}      \
                                     --buildtype=release     \

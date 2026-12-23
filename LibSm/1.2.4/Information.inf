@@ -12,3 +12,13 @@ DEPENDENCIES
     @XorgBase-Main:Xtrans>=1.5.0
     @XorgBase-Main:LibIce>=1.1.1
     @XorgBase-Main:Xorgproto>=0.0.0-20230201
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static --disable-doc
+    phases: Configure

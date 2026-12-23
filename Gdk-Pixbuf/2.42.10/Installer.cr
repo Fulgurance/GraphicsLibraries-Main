@@ -8,11 +8,10 @@ class Target < ISM::Software
     def configure
         super
 
-        runMesonCommand(arguments:  "setup --reconfigure                    \
+        runMesonCommand(arguments:  "setup --wrap-mode=nofallback --reconfigure                    \
                                     #{@buildDirectoryNames["MainBuild"]}    \
                                     --prefix=/usr                           \
-                                    --buildtype=release                     \
-                                    --wrap-mode=nofallback                  \
+                                    --buildtype=release                     \ \
                                     -Dman=false",
                         path:       sourcePath)
     end

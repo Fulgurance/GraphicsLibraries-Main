@@ -11,3 +11,13 @@ WEBSITE
 DEPENDENCIES
     @GraphicsLibraries-Main:FreeType>=2.13.1
     @Utilities-Main:Gperf>=3.1.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-docs --disable-doc
+    phases: Configure

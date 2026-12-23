@@ -37,3 +37,13 @@ OPTIONS
         @GraphicsLibraries-Main:Librsvg>=2.56.3
 ALLOWCODEPENDENCIES
     @GraphicsLibraries-Main:Harfbuzz
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --enable-freetype-config {{--with-harfbuzz|--without-harfbuzz}} --disable-static
+    phases: Configure
