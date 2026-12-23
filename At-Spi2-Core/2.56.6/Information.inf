@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.gnome.org/GNOME/at-spi2-core
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @Utilities-Main:Dbus>=1.14.8
     @BaseLibraries-Main:Glib>=2.76.4
 OPTIONS

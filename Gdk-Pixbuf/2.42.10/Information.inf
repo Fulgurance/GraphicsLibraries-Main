@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/GNOME/gdk-pixbuf
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @BaseLibraries-Main:Glib>=2.76.4
     @GraphicsLibraries-Main:Libjpeg-Turbo>=3.0.0
     @GraphicsLibraries-Main:Libpng>=1.6.40

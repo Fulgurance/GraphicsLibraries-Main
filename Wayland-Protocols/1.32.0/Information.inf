@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://wayland.freedesktop.org
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @GraphicsLibraries-Main:Wayland>=1.22.0
 COMPONENTS
     name: GraphicalServer

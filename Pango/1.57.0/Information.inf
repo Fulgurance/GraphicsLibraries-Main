@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.gnome.org/GNOME/pango/
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @GraphicsLibraries-Main:Fontconfig>=2.14.2
     @GraphicsLibraries-Main:FreeType>=2.13.1(Harfbuzz)
     @GraphicsLibraries-Main:Harfbuzz>=8.1.1(Glib)

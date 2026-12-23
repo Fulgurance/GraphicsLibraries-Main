@@ -9,4 +9,5 @@ DESCRIPTION
 WEBSITE
     https://github.com/anholt/libepoxy
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @GraphicsLibraries-Main:Mesa>=23.1.6

@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @BaseLibraries-Main:Glib>=2.82.2
 OPTIONS
     name: Gobject-Introspection

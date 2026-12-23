@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://mesa.freedesktop.org
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @XorgBase-Main:LibX11>=1.8.6
     @XorgBase-Main:LibXext>=1.3.5
     @XorgBase-Main:Libxcb>=1.16.0

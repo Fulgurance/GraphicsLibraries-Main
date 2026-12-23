@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/GNOME/libnotify
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @GraphicsLibraries-Main:Gtk>=3.24.38
 OPTIONS
     name: Gobject-Introspection

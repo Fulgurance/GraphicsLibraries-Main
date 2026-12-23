@@ -9,4 +9,5 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/vdpau/libvdpau
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @XorgBase-Main:LibX11>=1.8.6

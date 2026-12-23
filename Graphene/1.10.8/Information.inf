@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/ebassi/graphene
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @BaseLibraries-Main:Glib>=2.76.4
 OPTIONS
     name: Gobject-Introspection

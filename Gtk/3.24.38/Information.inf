@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://www.gtk.org/
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @XorgBase-Main:LibX11>=1.8.6
     @XorgBase-Main:LibXrender>=0.9.11
     @XorgBase-Main:LibXi>=1.8.1

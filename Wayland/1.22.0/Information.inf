@@ -9,4 +9,5 @@ DESCRIPTION
 WEBSITE
     https://wayland.freedesktop.org
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @BaseLibraries-Main:Libxml2>=2.10.4
