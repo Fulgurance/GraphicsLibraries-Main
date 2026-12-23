@@ -18,7 +18,7 @@ DEPENDENCIES
     @XorgBase-Main:Xorgproto>=0.0.0-20230201
     @XorgBase-Main:LibXfixes>=6.0.1
     @GraphicsLibraries-Main:Libdrm>=2.4.115
-    @BaseLibraries-Main:Mako>=1.2.4
+    @PythonLibraries-Main:Mako>=1.2.4
 OPTIONS
     name: Libva
     description: Enable libva support for VA-API support for gallium drivers

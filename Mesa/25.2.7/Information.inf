@@ -17,11 +17,11 @@ DEPENDENCIES
     @XorgBase-Main:LibXrandr>=1.5.3
     @XorgBase-Main:Xorgproto>=0.0.0-20230201
     @GraphicsLibraries-Main:Libdrm>=2.4.115
-    @BaseLibraries-Main:Mako>=1.2.4
+    @PythonLibraries-Main:Mako>=1.2.4
     @GraphicsLibraries-Main:Glslang>=14.3.0
-    @BaseLibraries-Main:Ply>=3.11.0
+    @PythonLibraries-Main:Ply>=3.11.0
     @BaseLibraries-Main:Opencl-Icd-Loader>=0.0.0-20241024
-    @BaseLibraries-Main:PyYaml>=6.0.3
+    @PythonLibraries-Main:PyYaml>=6.0.3
 OPTIONS
     name: Gallium-Driver-R300
     description: Enable gallium support for driver r300
@@ -131,7 +131,7 @@ OPTIONS
     name: Ply
     description: Enable ply support for Intel vulkan driver
     dependencies:
-        @BaseLibraries-Main:Ply>=3.11.0
+        @PythonLibraries-Main:Ply>=3.11.0
 
     name: Libgcrypt
     description: Enable libgcrypt support
