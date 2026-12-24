@@ -1,0 +1,18 @@
+MULTIPLEVERSIONS
+    Family
+VERSIONS
+    name: 2
+    releases:
+        2.0.0
+
+    name: 3
+    releases:
+        3.0.0
+        3.24.38
+        3.24.51
+
+    name: 4
+    releases:
+        4.0.0
+        4.16.5
+        4.21.0

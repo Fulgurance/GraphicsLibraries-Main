@@ -12,17 +12,17 @@ DEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @XorgBase-Main:LibX11>=1.8.6
     @XorgBase-Main:LibXext>=1.3.5
-    @XorgBase-Main:Libxcb>=1.16.0
+    @XorgBase-Main:Libxcb>=1.16
     @XorgBase-Main:Libxshmfence>=1.3.2
     @XorgBase-Main:LibXxf86vm>=1.1.5
     @XorgBase-Main:LibXrandr>=1.5.3
-    @XorgBase-Main:Xorgproto>=0.0.0-20230201
+    @XorgBase-Main:Xorgproto>=2023.2
     @XorgBase-Main:LibXfixes>=6.0.1
     @GraphicsLibraries-Main:Libdrm>=2.4.115
     @PythonLibraries-Main:Mako>=1.2.4
     @GraphicsLibraries-Main:Glslang>=14.3.0
     @PythonLibraries-Main:Ply>=3.11.0
-    @BaseLibraries-Main:Opencl-Icd-Loader>=0.0.0-20241024
+    @BaseLibraries-Main:Opencl-Icd-Loader>=20241024
 OPTIONS
     name: Gallium-Driver-R300
     description: Enable gallium support for driver r300
@@ -112,7 +112,7 @@ OPTIONS
     description: Enable wayland-protocols support
     active: true
     dependencies:
-        @GraphicsLibraries-Main:Wayland-Protocols>=1.32.0
+        @GraphicsLibraries-Main:Wayland-Protocols>=1.32
 
     name: Libclc
     description: Enable libclc support for Intel iris gallium driver

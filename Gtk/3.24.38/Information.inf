@@ -35,7 +35,7 @@ OPTIONS
     name: Wayland-Protocols
     description: Enable wayland-protocols support
     dependencies:
-        @GraphicsLibraries-Main:Wayland-Protocols>=1.32.0
+        @GraphicsLibraries-Main:Wayland-Protocols>=1.32
 
     name: Colord
     description: Enable colord support
@@ -46,5 +46,3 @@ OPTIONS
     description: Enable cups support
     dependencies:
         @Utilities-Main:Cups>=2.4.6
-MULTIPLEVERSIONS
-    major

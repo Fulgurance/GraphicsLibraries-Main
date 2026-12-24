@@ -19,7 +19,7 @@ OPTIONS
         @XorgBase-Main:LibX11>=1.8.6
         @XorgBase-Main:LibXext>=1.3.5
         @XorgBase-Main:LibXrender>=0.9.11
-        @XorgBase-Main:Libxcb>=1.16.0
+        @XorgBase-Main:Libxcb>=1.16
 
     name: Fontconfig
     description: Enable fontconfig support

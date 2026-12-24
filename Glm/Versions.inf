@@ -1,0 +1,11 @@
+MULTIPLEVERSIONS
+    Single
+VERSIONS
+    name: 0
+    releases:
+        0.9.9-r.8
+
+    name: 1
+    releases:
+        1.0.1
+        1.0.2

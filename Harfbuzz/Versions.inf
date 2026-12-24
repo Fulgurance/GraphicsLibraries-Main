@@ -1,0 +1,14 @@
+MULTIPLEVERSIONS
+    Single
+VERSIONS
+    name: 8
+    releases:
+        8.1.1
+
+    name: 10
+    releases:
+        10.1.0
+
+    name: 12
+    releases:
+        12.2.0

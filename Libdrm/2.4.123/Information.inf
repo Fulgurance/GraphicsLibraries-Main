@@ -15,4 +15,4 @@ OPTIONS
     name: Intel
     description: Build the Intel DRM library using PCI device discovery
     dependencies:
-        @XorgBase-Main:Libpciaccess>=0.17.0
+        @XorgBase-Main:Libpciaccess>=0.17

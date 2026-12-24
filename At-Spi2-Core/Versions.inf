@@ -1,0 +1,9 @@
+MULTIPLEVERSIONS
+    Single
+VERSIONS
+    name: Main
+    releases:
+        2.40.3
+        2.48.3
+        2.54.0
+        2.56.6

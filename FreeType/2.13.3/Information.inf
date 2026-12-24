@@ -24,7 +24,7 @@ OPTIONS
     name: Which
     description: Enable which support
     dependencies:
-        @Utilities-Main:Which>=2.21.0
+        @Utilities-Main:Which>=2.21
 
     name: Brotli
     description: Enable brotli support

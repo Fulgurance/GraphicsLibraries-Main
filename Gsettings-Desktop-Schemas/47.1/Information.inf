@@ -1,7 +1,7 @@
 NAME
     Gsettings-Desktop-Schemas
 VERSION
-    44.0.0
+    47.1
 ARCHITECTURES
     x86_64
 DESCRIPTION
@@ -10,4 +10,9 @@ WEBSITE
     https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas
 DEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
-    @BaseLibraries-Main:Gobject-Introspection>=1.76.1
+    @BaseLibraries-Main:Glib>=2.82.2
+OPTIONS
+    name: Gobject-Introspection
+    description: Enable gobject-introspection support
+    dependencies:
+        @BaseLibraries-Main:Gobject-Introspection>=1.76.1

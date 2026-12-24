@@ -25,7 +25,7 @@ OPTIONS
     name: Lcms2
     description: Enable lcms2 support
     dependencies:
-        @Utilities-Main:Lcms2>=2.14.0
+        @Utilities-Main:Lcms2>=2.14
 
     name: Libjpeg-Turbo
     description: Enable libjpeg-turbo support

@@ -1,7 +1,7 @@
 NAME
     Startup-Notification
 VERSION
-    0.12.0
+    0.12
 ARCHITECTURES
     x86_64
 DESCRIPTION
@@ -10,7 +10,7 @@ WEBSITE
     https://freedesktop.org/wiki/Software/startup-notification/
 DEPENDENCIES
     @XorgBase-Main:LibX11>=1.8.6
-    @XorgBase-Main:Libxcb>=1.16.0
+    @XorgBase-Main:Libxcb>=1.16
     @XorgBase-Main:Xcb-Util>=0.4.0
 ALLOWEDLOCALTOOLS
     name: Configure
