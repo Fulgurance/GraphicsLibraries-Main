@@ -20,7 +20,7 @@ DEPENDENCIES
     @GraphicsLibraries-Main:Libdrm>=2.4.115
     @PythonLibraries-Main:Mako>=1.2.4
     @GraphicsLibraries-Main:Glslang>=14.3.0
-    @PythonLibraries-Main:Ply>=3.11.0
+    @PythonLibraries-Main:Ply>=3.11
     @BaseLibraries-Main:Opencl-Icd-Loader>=20241024
     @PythonLibraries-Main:PyYaml>=6.0.3
 OPTIONS
@@ -99,7 +99,7 @@ OPTIONS
     name: Libva
     description: Enable libva support for VA-API support for gallium drivers
     dependencies:
-        @GraphicsLibraries-Main:Libva>=2.19.0
+        @MultimediaLibraries-Main:Libva>=2.19.0
 
     name: Libvdpau
     description: Enable libvdpau support
@@ -132,7 +132,7 @@ OPTIONS
     name: Ply
     description: Enable ply support for Intel vulkan driver
     dependencies:
-        @PythonLibraries-Main:Ply>=3.11.0
+        @PythonLibraries-Main:Ply>=3.11
 
     name: Libgcrypt
     description: Enable libgcrypt support

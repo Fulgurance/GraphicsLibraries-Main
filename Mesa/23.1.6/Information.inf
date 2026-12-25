@@ -24,7 +24,7 @@ OPTIONS
     name: Libva
     description: Enable libva support for VA-API support for gallium drivers
     dependencies:
-        @GraphicsLibraries-Main:Libva>=2.19.0
+        @MultimediaLibraries-Main:Libva>=2.19.0
 
     name: Libvdpau
     description: Enable libvdpau support
