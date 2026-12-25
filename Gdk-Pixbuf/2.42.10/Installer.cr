@@ -4,7 +4,7 @@ class Target < ISM::Software
         @buildDirectory = true
         super
     end
-    
+
     def configure
         super
 
@@ -15,25 +15,19 @@ class Target < ISM::Software
                                     -Dman=false",
                         path:       sourcePath)
     end
-    
+
     def build
         super
 
         runNinjaCommand(path: buildPath)
     end
-    
+
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
                         path:           buildPath,
                         environment:    {"DESTDIR" => "#{stagedPath}"})
-    end
-
-    def install
-        super
-
-        runGdkPixbufQueryLoadersCommand(arguments: "--update-cache")
     end
 
 end

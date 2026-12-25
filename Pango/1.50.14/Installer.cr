@@ -18,8 +18,6 @@ class Target < ISM::Software
 
         deleteFileLine(path: "#{sourcePath}/meson.build",lineNumber: 92)
         deleteFileLine(path: "#{sourcePath}/meson.build",lineNumber: 134)
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def configure
@@ -52,16 +50,12 @@ class Target < ISM::Software
                                     -Dcairo=#{cairoMode}                                                            \
                                     -Dintrospection=#{gobjectIntrospectionMode}",
                         path:       sourcePath)
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def build
         super
 
         runNinjaCommand(path: buildPath)
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def prepareInstallation
@@ -70,8 +64,6 @@ class Target < ISM::Software
         runNinjaCommand(arguments:      "install",
                         path:           buildPath,
                         environment:    {"DESTDIR" => "#{stagedPath}"})
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
 end

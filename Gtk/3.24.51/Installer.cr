@@ -1,5 +1,5 @@
 class Target < ISM::Software
-    
+
     def prepare
         @buildDirectory = true
         super
@@ -31,13 +31,6 @@ class Target < ISM::Software
         runNinjaCommand(arguments:      "install",
                         path:           buildPath,
                         environment:    {"DESTDIR" => "#{stagedPath}"})
-    end
-
-    def deploy
-        super
-
-        runGtkQueryImmodules3Command(arguments: "--update-cache")
-        runGlibCompileSchemasCommand(arguments: "/usr/share/glib-2.0/schemas")
     end
 
 end

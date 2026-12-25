@@ -29,10 +29,4 @@ class Target < ISM::Software
                         environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
-    def install
-        super
-
-        runGlibCompileSchemasCommand(arguments: "/usr/share/glib-2.0/schemas")
-    end
-
 end

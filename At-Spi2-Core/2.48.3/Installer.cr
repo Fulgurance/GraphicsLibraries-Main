@@ -9,8 +9,6 @@ class Target < ISM::Software
     def prepare
         @buildDirectory = true
         super
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def configure
@@ -29,16 +27,12 @@ class Target < ISM::Software
                                     -Dsystemd_user_dir=/tmp \
                                     ..",
                         path:       buildPath)
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def build
         super
 
         runNinjaCommand(path: buildPath)
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def prepareInstallation
@@ -49,8 +43,6 @@ class Target < ISM::Software
                         environment:    {"DESTDIR" => "#{stagedPath}"})
 
         deleteFile(path: "#{stagedPath}/tmp/at-spi-dbus-bus.service")
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
 end
