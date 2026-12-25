@@ -1,0 +1,15 @@
+NAME
+    Wayland-Protocols
+VERSION
+    1.46
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Extends Wayland with shared protocols for desktop integration and device interaction.
+WEBSITE
+    https://wayland.freedesktop.org
+DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
+    @GraphicsLibraries-Main:Wayland>=1.23.0
+COMPONENTS
+    name: GraphicalServer
