@@ -10,8 +10,11 @@ WEBSITE
     https://gitlab.com/libtiff/libtiff
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+
     @ProgrammingTools-Main:Binutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Freeglut

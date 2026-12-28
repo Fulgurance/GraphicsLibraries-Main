@@ -12,7 +12,11 @@ DEPENDENCIES
     @GraphicsLibraries-Main:Mesa>=23.1.6
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
+
     @GraphicsLibraries-Main:Mesa>=23.1.6
+
     @ProgrammingTools-Main:Binutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Ninja

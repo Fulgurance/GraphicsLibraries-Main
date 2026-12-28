@@ -10,14 +10,21 @@ WEBSITE
     https://www.freedesktop.org/software/fontconfig
 DEPENDENCIES
     @GraphicsLibraries-Main:FreeType>=2.13.1
+
     @Utilities-Main:Gperf>=3.1.0
 BUILDDEPENDENCIES
     @GraphicsLibraries-Main:FreeType>=2.13.1
+
     @Utilities-Main:Gperf>=3.1.0
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
