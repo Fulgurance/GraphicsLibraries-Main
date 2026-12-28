@@ -8,5 +8,10 @@ DESCRIPTION
     Encodes and decodes JPEG images using optimised routines for modern processors.
 WEBSITE
     https://sourceforge.net/projects/libjpeg-turbo/
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

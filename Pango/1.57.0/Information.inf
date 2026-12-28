@@ -9,24 +9,39 @@ DESCRIPTION
 WEBSITE
     https://gitlab.gnome.org/GNOME/pango/
 DEPENDENCIES
+    @GraphicsLibraries-Main:Fontconfig>=2.14.2
+    @GraphicsLibraries-Main:FreeType>=2.13.1(Harfbuzz)
+    @GraphicsLibraries-Main:Harfbuzz>=8.1.1(Glib)
+    @GraphicsLibraries-Main:Fribidi>=1.0.13
+    @BaseLibraries-Main:Glib>=2.76.4
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @GraphicsLibraries-Main:Fontconfig>=2.14.2
     @GraphicsLibraries-Main:FreeType>=2.13.1(Harfbuzz)
     @GraphicsLibraries-Main:Harfbuzz>=8.1.1(Glib)
     @GraphicsLibraries-Main:Fribidi>=1.0.13
     @BaseLibraries-Main:Glib>=2.76.4
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Cairo
     description: Enable cairo support
     dependencies:
+        @GraphicsLibraries-Main:Cairo>=1.17.6
+    buildDependencies:
         @GraphicsLibraries-Main:Cairo>=1.17.6
 
     name: Gobject-Introspection
     description: Enable Gobject-Introspection support required for Gnome
     dependencies:
         @BaseLibraries-Main:Gobject-Introspection>=1.76.1
+    buildDependencies:
+        @BaseLibraries-Main:Gobject-Introspection>=1.76.1
 
     name: Xft
     description: Build the Xft text rendering backend
     dependencies:
+        @XorgBase-Main:LibXft>=2.3.8
+    buildDependencies:
         @XorgBase-Main:LibXft>=2.3.8

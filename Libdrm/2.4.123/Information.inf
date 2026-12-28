@@ -9,10 +9,17 @@ DESCRIPTION
 WEBSITE
     https://dri.freedesktop.org/libdrm
 DEPENDENCIES
+    @SystemBase-Main:SystemBase>=0.2.0
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @SystemBase-Main:SystemBase>=0.2.0
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Intel
     description: Build the Intel DRM library using PCI device discovery
     dependencies:
+        @XorgBase-Main:Libpciaccess>=0.17
+    buildDependencies:
         @XorgBase-Main:Libpciaccess>=0.17

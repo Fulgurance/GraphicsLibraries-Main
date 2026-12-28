@@ -8,5 +8,8 @@ DESCRIPTION
     Declares Vulkan types, constants and functions for building graphics applications.
 WEBSITE
     https://github.com/KhronosGroup/Vulkan-Headers
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

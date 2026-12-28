@@ -8,20 +8,29 @@ DESCRIPTION
     Reads and writes TIFF images with support for multiple pages and compression formats.
 WEBSITE
     https://gitlab.com/libtiff/libtiff
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Freeglut
     description: Enable freeglut support
     dependencies:
+        @GraphicsLibraries-Main:Freeglut>=3.4.0
+    buildDependencies:
         @GraphicsLibraries-Main:Freeglut>=3.4.0
 
     name: Libjpeg-Turbo
     description: Enable libjpeg-turbo support
     dependencies:
         @GraphicsLibraries-Main:Libjpeg-Turbo>=3.0.0
+    buildDependencies:
+        @GraphicsLibraries-Main:Libjpeg-Turbo>=3.0.0
 
     name: Libwebp
     description: Enable libwebp support
     dependencies:
+        @NetworkingLibraries-Main:Libwebp>=1.3.1
+    buildDependencies:
         @NetworkingLibraries-Main:Libwebp>=1.3.1

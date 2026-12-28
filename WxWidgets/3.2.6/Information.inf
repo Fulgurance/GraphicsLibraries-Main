@@ -8,5 +8,8 @@ DESCRIPTION
     Builds portable graphical applications in C++ using native controls on each platform.
 WEBSITE
     https://github.com/wxWidgets/wxWidgets
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

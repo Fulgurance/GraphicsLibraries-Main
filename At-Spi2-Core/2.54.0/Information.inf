@@ -9,9 +9,15 @@ DESCRIPTION
 WEBSITE
     https://gitlab.gnome.org/GNOME/at-spi2-core
 DEPENDENCIES
+    @Utilities-Main:Dbus>=1.14.8
+    @BaseLibraries-Main:Glib>=2.76.4
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @Utilities-Main:Dbus>=1.14.8
     @BaseLibraries-Main:Glib>=2.76.4
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: X11
     description: Build accessibility support for X11 input and events
@@ -19,8 +25,14 @@ OPTIONS
         @XorgBase-Main:LibX11>=1.8.6
         @XorgBase-Main:LibXi>=1.8.1
         @XorgBase-Main:LibXtst>=1.2.4
+    buildDependencies:
+        @XorgBase-Main:LibX11>=1.8.6
+        @XorgBase-Main:LibXi>=1.8.1
+        @XorgBase-Main:LibXtst>=1.2.4
 
     name: Gobject-Introspection
     description: Enable gobject-introspection support
     dependencies:
+        @BaseLibraries-Main:Gobject-Introspection>=1.76.1
+    buildDependencies:
         @BaseLibraries-Main:Gobject-Introspection>=1.76.1

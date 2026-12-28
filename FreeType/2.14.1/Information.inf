@@ -10,30 +10,47 @@ WEBSITE
     https://freetype.org/
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+BUILDDEPENDENCIES
+    @SystemBase-Main:SystemBase>=0.2.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Harfbuzz
     description: Enable harfbuzz support
     dependencies:
+        @GraphicsLibraries-Main:Harfbuzz>=8.1.1
+    buildDependencies:
         @GraphicsLibraries-Main:Harfbuzz>=8.1.1
 
     name: Libpng
     description: Enable libpng support
     dependencies:
         @GraphicsLibraries-Main:Libpng>=1.6.40
+    buildDependencies:
+        @GraphicsLibraries-Main:Libpng>=1.6.40
 
     name: Which
     description: Enable which support
     dependencies:
+        @Utilities-Main:Which>=2.21
+    buildDependencies:
         @Utilities-Main:Which>=2.21
 
     name: Brotli
     description: Enable brotli support
     dependencies:
         @BaseLibraries-Main:Brotli>=1.0.9
+    buildDependencies:
+        @BaseLibraries-Main:Brotli>=1.0.9
 
     name: Librsvg
     description: Enable libsrvg support
     dependencies:
+        @GraphicsLibraries-Main:Librsvg>=2.56.3
+    buildDependencies:
         @GraphicsLibraries-Main:Librsvg>=2.56.3
 ALLOWCODEPENDENCIES
     @GraphicsLibraries-Main:Harfbuzz

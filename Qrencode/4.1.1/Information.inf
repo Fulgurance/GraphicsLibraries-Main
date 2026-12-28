@@ -10,6 +10,13 @@ WEBSITE
     https://github.com/fukuchi/libqrencode
 DEPENDENCIES
     @GraphicsLibraries-Main:Libpng>=1.6.37
+BUILDDEPENDENCIES
+    @GraphicsLibraries-Main:Libpng>=1.6.37
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script

@@ -8,5 +8,8 @@ DESCRIPTION
     Composites pixels, transforms images and blends colour channels in software.
 WEBSITE
     https://www.cairographics.org
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja

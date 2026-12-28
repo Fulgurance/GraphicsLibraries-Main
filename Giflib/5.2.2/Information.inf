@@ -10,3 +10,10 @@ WEBSITE
     https://sourceforge.net/projects/giflib/
 DEPENDENCIES
     @Xml-Main:Xmlto>=0.0.28
+BUILDDEPENDENCIES
+    @Xml-Main:Xmlto>=0.0.28
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

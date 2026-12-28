@@ -9,12 +9,20 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/wayland/weston
 DEPENDENCIES
+    @GraphicsLibraries-Main:Wayland>=1.24.0
+    @Utilities-Main:Seatd>=0.9.1
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @GraphicsLibraries-Main:Wayland>=1.24.0
     @Utilities-Main:Seatd>=0.9.1
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Libwebp
     description: Enable libwebp support
     active: true
     dependencies:
+        @NetworkingLibraries-Main:Libwebp>=1.6.0
+    buildDependencies:
         @NetworkingLibraries-Main:Libwebp>=1.6.0

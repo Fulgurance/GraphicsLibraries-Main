@@ -9,41 +9,61 @@ DESCRIPTION
 WEBSITE
     https://github.com/GNOME/gdk-pixbuf
 DEPENDENCIES
+    @BaseLibraries-Main:Glib>=2.76.4
+    @GraphicsLibraries-Main:Libjpeg-Turbo>=3.0.0
+    @GraphicsLibraries-Main:Libpng>=1.6.40
+    @BaseLibraries-Main:Shared-Mime-Info>=2.2
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @BaseLibraries-Main:Glib>=2.76.4
     @GraphicsLibraries-Main:Libjpeg-Turbo>=3.0.0
     @GraphicsLibraries-Main:Libpng>=1.6.40
     @BaseLibraries-Main:Shared-Mime-Info>=2.2
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Librsvg
     description: Enable libsrvg support
     active: true
     dependencies:
         @GraphicsLibraries-Main:Librsvg>=2.56.3
+    buildDependencies:
+        @GraphicsLibraries-Main:Librsvg>=2.56.3
 
     name: Libtiff
     description: Enable libtiff support
     dependencies:
+        @GraphicsLibraries-Main:Libtiff>=4.5.1
+    buildDependencies:
         @GraphicsLibraries-Main:Libtiff>=4.5.1
 
     name: Gobject-Introspection
     description: Enable gobject-introspection support
     dependencies:
         @BaseLibraries-Main:Gobject-Introspection>=1.76.1
+    buildDependencies:
+        @BaseLibraries-Main:Gobject-Introspection>=1.76.1
 
     name: Gdk-Pixbuf-Xlib
     description: Enable gdk-pixbuf-xlib support
     dependencies:
+        @GraphicsLibraries-Main:Gdk-Pixbuf-Xlib>=2.40.2
+    buildDependencies:
         @GraphicsLibraries-Main:Gdk-Pixbuf-Xlib>=2.40.2
 
     name: Libavif
     description: Enable libavif support
     dependencies:
         @GraphicsLibraries-Main:Libavif>=0.11.1
+    buildDependencies:
+        @GraphicsLibraries-Main:Libavif>=0.11.1
 
     name: Webp-Pixbuf-Loader
     description: Enable webp-pixbuf-loader support
     dependencies:
+        @GraphicsLibraries-Main:Webp-Pixbuf-Loader>=0.2.4
+    buildDependencies:
         @GraphicsLibraries-Main:Webp-Pixbuf-Loader>=0.2.4
 ALLOWCODEPENDENCIES
     @GraphicsLibraries-Main:Librsvg

@@ -9,6 +9,17 @@ DESCRIPTION
 WEBSITE
     https://mesa.freedesktop.org
 DEPENDENCIES
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXext>=1.3.5
+    @XorgBase-Main:Libxcb>=1.16
+    @XorgBase-Main:Libxshmfence>=1.3.2
+    @XorgBase-Main:LibXxf86vm>=1.1.5
+    @XorgBase-Main:LibXrandr>=1.5.3
+    @XorgBase-Main:Xorgproto>=2023.2
+    @XorgBase-Main:LibXfixes>=6.0.1
+    @GraphicsLibraries-Main:Libdrm>=2.4.115
+    @PythonLibraries-Main:Mako>=1.2.4
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @XorgBase-Main:LibX11>=1.8.6
     @XorgBase-Main:LibXext>=1.3.5
@@ -20,15 +31,22 @@ DEPENDENCIES
     @XorgBase-Main:LibXfixes>=6.0.1
     @GraphicsLibraries-Main:Libdrm>=2.4.115
     @PythonLibraries-Main:Mako>=1.2.4
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Libva
     description: Enable libva support for VA-API support for gallium drivers
     dependencies:
         @MultimediaLibraries-Main:Libva>=2.19.0
+    buildDependencies:
+        @MultimediaLibraries-Main:Libva>=2.19.0
 
     name: Libvdpau
     description: Enable libvdpau support
     dependencies:
+        @GraphicsLibraries-Main:Libvdpau>=1.5.0
+    buildDependencies:
         @GraphicsLibraries-Main:Libvdpau>=1.5.0
 
     name: Libelf
@@ -36,11 +54,15 @@ OPTIONS
     active: true
     dependencies:
         @BaseLibraries-Main:Libelf>=0.189.0
+    buildDependencies:
+        @BaseLibraries-Main:Libelf>=0.189.0
 
     name: Llvm
     description: Enable llvm support for Gallium3D, nouveau, r300 and radeon drivers
     active: true
     dependencies:
+        @ProgrammingLanguages-Main:Llvm>=16.0.5
+    buildDependencies:
         @ProgrammingLanguages-Main:Llvm>=16.0.5
 
     name: Wayland-Protocols
@@ -48,28 +70,40 @@ OPTIONS
     active: true
     dependencies:
         @GraphicsLibraries-Main:Wayland-Protocols>=1.32
+    buildDependencies:
+        @GraphicsLibraries-Main:Wayland-Protocols>=1.32
 
     name: Libgcrypt
     description: Enable libgcrypt support
     dependencies:
+        @SecurityLibraries-Main:Libgcrypt>=1.10.2
+    buildDependencies:
         @SecurityLibraries-Main:Libgcrypt>=1.10.2
 
     name: Libunwind
     description: Enable libunwind support
     dependencies:
         @BaseLibraries-Main:Libunwind>=1.6.2
+    buildDependencies:
+        @BaseLibraries-Main:Libunwind>=1.6.2
 
     name: Lm-Sensors
     description: Enable lm-sensors support
     dependencies:
+        @Utilities-Main:Lm-Sensors>=3.6.0
+    buildDependencies:
         @Utilities-Main:Lm-Sensors>=3.6.0
 
     name: Nettle
     description: Enable nettle support
     dependencies:
         @SecurityLibraries-Main:Nettle>=3.9.1
+    buildDependencies:
+        @SecurityLibraries-Main:Nettle>=3.9.1
 
     name: Valgrind
     description: Enable valgrind support
     dependencies:
+        @Utilities-Main:Valgrind>=3.21.0
+    buildDependencies:
         @Utilities-Main:Valgrind>=3.21.0

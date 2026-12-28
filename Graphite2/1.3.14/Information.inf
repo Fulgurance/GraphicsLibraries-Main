@@ -8,5 +8,10 @@ DESCRIPTION
     Shapes text using the language-specific rules embedded in Graphite-enabled fonts.
 WEBSITE
     https://github.com/silnrsi/graphite
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.21.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

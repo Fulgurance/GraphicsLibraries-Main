@@ -9,6 +9,20 @@ DESCRIPTION
 WEBSITE
     https://mesa.freedesktop.org
 DEPENDENCIES
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXext>=1.3.5
+    @XorgBase-Main:Libxcb>=1.16
+    @XorgBase-Main:Libxshmfence>=1.3.2
+    @XorgBase-Main:LibXxf86vm>=1.1.5
+    @XorgBase-Main:LibXrandr>=1.5.3
+    @XorgBase-Main:Xorgproto>=2023.2
+    @GraphicsLibraries-Main:Libdrm>=2.4.115
+    @PythonLibraries-Main:Mako>=1.2.4
+    @GraphicsLibraries-Main:Glslang>=14.3.0
+    @PythonLibraries-Main:Ply>=3.11
+    @BaseLibraries-Main:Opencl-Icd-Loader>=20241024
+    @PythonLibraries-Main:PyYaml>=6.0.3
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @XorgBase-Main:LibX11>=1.8.6
     @XorgBase-Main:LibXext>=1.3.5
@@ -23,6 +37,9 @@ DEPENDENCIES
     @PythonLibraries-Main:Ply>=3.11
     @BaseLibraries-Main:Opencl-Icd-Loader>=20241024
     @PythonLibraries-Main:PyYaml>=6.0.3
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Gallium-Driver-R300
     description: Enable gallium support for driver r300
@@ -37,6 +54,8 @@ OPTIONS
     description: Enable gallium support for driver Nouveau
     active: true
     dependencies:
+        @ProgrammingTools-Main:Rust-Bindgen>=0.71.1
+    buildDependencies:
         @ProgrammingTools-Main:Rust-Bindgen>=0.71.1
 
     name: Gallium-Driver-Virgl
@@ -56,11 +75,15 @@ OPTIONS
     description: Enable gallium support for driver i915
     dependencies:
         @GraphicsLibraries-Main:Libdrm>=2.4.115(Intel)
+    buildDependencies:
+        @GraphicsLibraries-Main:Libdrm>=2.4.115(Intel)
 
     name: Gallium-Driver-Zink
     description: Enable gallium support for driver zink
     active: true
     dependencies:
+        @GraphicsLibraries-Main:Vulkan-Loader>=1.4.307
+    buildDependencies:
         @GraphicsLibraries-Main:Vulkan-Loader>=1.4.307
 
     name: Gallium-Driver-Softpipe
@@ -75,35 +98,49 @@ OPTIONS
     description: Enable vulkan support for driver amd
     dependencies:
         @GraphicsLibraries-Main:Vulkan-Loader>=1.4.307
+    buildDependencies:
+        @GraphicsLibraries-Main:Vulkan-Loader>=1.4.307
 
     name: Vulkan-Driver-Intel
     description: Enable vulkan support for driver intel
     dependencies:
+        @GraphicsLibraries-Main:Vulkan-Loader>=1.4.307
+    buildDependencies:
         @GraphicsLibraries-Main:Vulkan-Loader>=1.4.307
 
     name: Vulkan-Driver-Intel-Hasvk
     description: Enable vulkan support for driver intel hasvk
     dependencies:
         @GraphicsLibraries-Main:Vulkan-Loader>=1.4.307
+    buildDependencies:
+        @GraphicsLibraries-Main:Vulkan-Loader>=1.4.307
 
     name: Vulkan-Driver-Nouveau
     description: Enable vulkan support for driver nouveau
     dependencies:
+        @ProgrammingTools-Main:Rust-Bindgen>=0.71.1
+    buildDependencies:
         @ProgrammingTools-Main:Rust-Bindgen>=0.71.1
 
     name: Vulkan-Driver-Swrast
     description: Enable vulkan support for driver swrast
     dependencies:
         @GraphicsLibraries-Main:Vulkan-Loader>=1.4.307
+    buildDependencies:
+        @GraphicsLibraries-Main:Vulkan-Loader>=1.4.307
 
     name: Libva
     description: Enable libva support for VA-API support for gallium drivers
     dependencies:
         @MultimediaLibraries-Main:Libva>=2.19.0
+    buildDependencies:
+        @MultimediaLibraries-Main:Libva>=2.19.0
 
     name: Libvdpau
     description: Enable libvdpau support
     dependencies:
+        @GraphicsLibraries-Main:Libvdpau>=1.5.0
+    buildDependencies:
         @GraphicsLibraries-Main:Libvdpau>=1.5.0
 
     name: Llvm
@@ -111,11 +148,15 @@ OPTIONS
     active: true
     dependencies:
         @ProgrammingLanguages-Main:Llvm>=16.0.5
+    buildDependencies:
+        @ProgrammingLanguages-Main:Llvm>=16.0.5
 
     name: Wayland-Protocols
     description: Enable wayland-protocols support
     active: true
     dependencies:
+        @GraphicsLibraries-Main:Wayland-Protocols>=1.32
+    buildDependencies:
         @GraphicsLibraries-Main:Wayland-Protocols>=1.32
 
     name: Libclc
@@ -123,38 +164,54 @@ OPTIONS
     active: true
     dependencies:
         @BaseLibraries-Main:Libclc>=18.1.7
+    buildDependencies:
+        @BaseLibraries-Main:Libclc>=18.1.7
 
     name: Vulkan-Loader
     description: Enable vulkan-loader support for Zink gallium driver
     dependencies:
+        @GraphicsLibraries-Main:Vulkan-Loader>=1.3.294
+    buildDependencies:
         @GraphicsLibraries-Main:Vulkan-Loader>=1.3.294
 
     name: Ply
     description: Enable ply support for Intel vulkan driver
     dependencies:
         @PythonLibraries-Main:Ply>=3.11
+    buildDependencies:
+        @PythonLibraries-Main:Ply>=3.11
 
     name: Libgcrypt
     description: Enable libgcrypt support
     dependencies:
+        @SecurityLibraries-Main:Libgcrypt>=1.10.2
+    buildDependencies:
         @SecurityLibraries-Main:Libgcrypt>=1.10.2
 
     name: Libunwind
     description: Enable libunwind support
     dependencies:
         @BaseLibraries-Main:Libunwind>=1.6.2
+    buildDependencies:
+        @BaseLibraries-Main:Libunwind>=1.6.2
 
     name: Lm-Sensors
     description: Enable lm-sensors support
     dependencies:
+        @Utilities-Main:Lm-Sensors>=3.6.0
+    buildDependencies:
         @Utilities-Main:Lm-Sensors>=3.6.0
 
     name: Nettle
     description: Enable nettle support
     dependencies:
         @SecurityLibraries-Main:Nettle>=3.9.1
+    buildDependencies:
+        @SecurityLibraries-Main:Nettle>=3.9.1
 
     name: Valgrind
     description: Enable valgrind support
     dependencies:
+        @Utilities-Main:Valgrind>=3.21.0
+    buildDependencies:
         @Utilities-Main:Valgrind>=3.21.0

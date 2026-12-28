@@ -8,5 +8,8 @@ DESCRIPTION
     Arranges mixed left-to-right and right-to-left text using the Unicode bidi algorithm.
 WEBSITE
     https://github.com/fribidi/fribidi
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
