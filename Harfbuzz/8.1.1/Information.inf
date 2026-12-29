@@ -10,19 +10,13 @@ WEBSITE
     https://github.com/harfbuzz/harfbuzz
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
-
     @GraphicsLibraries-Main:FreeType>=2.13.1
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
-
     @SystemBase-Main:SystemBase>=0.2.0
-
     @GraphicsLibraries-Main:FreeType>=2.13.1
-
     @ProgrammingTools-Main:Binutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Gobject-Introspection

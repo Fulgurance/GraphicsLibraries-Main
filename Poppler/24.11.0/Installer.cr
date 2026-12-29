@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-    
     def configure
         super
 
@@ -17,7 +12,7 @@ class Target < ISM::Software
                                     -DENABLE_QT6=ON                                                                     \
                                     -DENABLE_GPGME=#{option(name: "Gpgme") ? "ON" : "OFF"}                                    \
                                     -DENABLE_LIBTIFF=#{option(name: "Libtiff") ? "ON" : "OFF"}                                \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
     

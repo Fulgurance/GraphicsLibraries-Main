@@ -13,7 +13,6 @@ class Target < ISM::Software
     end
 
     def prepare
-        @buildDirectory = true
         super
 
         deleteFileLine(path: "#{sourcePath}/meson.build",lineNumber: 92)
@@ -43,7 +42,7 @@ class Target < ISM::Software
 
         runMesonCommand(arguments:  "setup --wrap-mode=nofallback                                                                          \
                                     --reconfigure                                                                   \
-                                    #{@buildDirectoryNames["MainBuild"]}                                            \
+                                    #{buildPath}                                            \
                                     --prefix=/usr                                                                   \
                                     #{platformOptions}                                                              \
                                     --buildtype=release                                                             \ \

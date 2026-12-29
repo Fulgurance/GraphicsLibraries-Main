@@ -1,7 +1,6 @@
 class Target < ISM::Software
 
     def prepare
-        @buildDirectory = true
         super
 
         replaceMatchingFileLine(  path:       "#{sourcePath}/tests/CMakeLists.txt",
@@ -13,7 +12,7 @@ class Target < ISM::Software
         super
 
         runCmakeCommand(arguments:  "-DCMAKE_INSTALL_PREFIX=/usr \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
     

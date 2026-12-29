@@ -12,17 +12,11 @@ DEPENDENCIES
     @GraphicsLibraries-Main:Fontconfig>=2.14.2
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
-
     @GraphicsLibraries-Main:Fontconfig>=2.14.2
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
 OPTIONS
     name: Boost

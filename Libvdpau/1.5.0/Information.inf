@@ -12,11 +12,7 @@ DEPENDENCIES
     @XorgBase-Main:LibX11>=1.8.6
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
-
     @XorgBase-Main:LibX11>=1.8.6
-
     @ProgrammingTools-Main:Binutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Ninja

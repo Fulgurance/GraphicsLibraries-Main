@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-    
     def configure
         super
 
@@ -15,7 +10,7 @@ class Target < ISM::Software
                                     -DCMAKE_INSTALL_DEFAULT_LIBDIR=lib                          \
                                     -DCMAKE_POLICY_VERSION_MINIMUM=3.5                          \
                                     -D CMAKE_SKIP_INSTALL_RPATH=ON                              \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
     

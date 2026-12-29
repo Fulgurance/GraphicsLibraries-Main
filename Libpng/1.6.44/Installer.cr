@@ -6,27 +6,27 @@ class Target < ISM::Software
         runLocalTool(name: "Configure",
                      arguments: "--prefix=/usr  \
                                  --disable-static",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
     
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
     
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
 
         createDirectory(path: "#{stagedPath}/usr/share/doc/#{versionName}")
 
-        copyFile(   path: "#{buildPath}README",
+        copyFile(   path: "#{inSourceBuildPath}/README",
                     targetPath: "#{stagedPath}/usr/share/doc/#{versionName}")
 
-        copyFile(   path: "#{buildPath}libpng-manual.txt",
+        copyFile(   path: "#{inSourceBuildPath}/libpng-manual.txt",
                     targetPath: "#{stagedPath}/usr/share/doc/#{versionName}")
     end
 

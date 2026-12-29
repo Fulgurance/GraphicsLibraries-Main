@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-    
     def configure
         super
 
@@ -12,7 +7,7 @@ class Target < ISM::Software
                                     -DCMAKE_INSTALL_PREFIX=/usr \
                                     -DENABLE_OPT=0              \
                                     -DALLOW_EXTERNAL_SPIRV_TOOLS=ON \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
     

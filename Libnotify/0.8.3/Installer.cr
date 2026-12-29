@@ -1,11 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-
-    end
-
     def configure
         super
 
@@ -15,7 +9,7 @@ class Target < ISM::Software
                                     -Dgtk_doc=false                                                     \
                                     -Dman=false                                                         \
                                     -Dintrospection=#{option(name: "Introspection") ? "enabled" : "disabled"} \
-                                    ..",
+                                    #{sourcePath}",
                         path:   buildPath)
     end
 

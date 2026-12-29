@@ -10,19 +10,13 @@ WEBSITE
     https://www.cairographics.org/
 DEPENDENCIES
     @GraphicsLibraries-Main:Libpng>=1.6.40
-
     @GraphicsLibraries-Main:Pixman>=0.42.2
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
-
     @GraphicsLibraries-Main:Libpng>=1.6.40
-
     @GraphicsLibraries-Main:Pixman>=0.42.2
-
     @ProgrammingTools-Main:Binutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Ninja
 OPTIONS
     name: X11

@@ -10,27 +10,17 @@ WEBSITE
     https://github.com/GNOME/gdk-pixbuf
 DEPENDENCIES
     @BaseLibraries-Main:Glib>=2.76.4
-
     @GraphicsLibraries-Main:Libjpeg-Turbo>=3.0.0
-
     @GraphicsLibraries-Main:Libpng>=1.6.40
-
     @BaseLibraries-Main:Shared-Mime-Info>=2.2
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
-
     @BaseLibraries-Main:Glib>=2.76.4
-
     @GraphicsLibraries-Main:Libjpeg-Turbo>=3.0.0
-
     @GraphicsLibraries-Main:Libpng>=1.6.40
-
     @BaseLibraries-Main:Shared-Mime-Info>=2.2
-
     @ProgrammingTools-Main:Binutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Librsvg

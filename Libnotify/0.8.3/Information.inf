@@ -12,13 +12,9 @@ DEPENDENCIES
     @GraphicsLibraries-Main:Gtk>=3.24.38
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
-
     @GraphicsLibraries-Main:Gtk>=3.24.38
-
     @ProgrammingTools-Main:Binutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Gobject-Introspection

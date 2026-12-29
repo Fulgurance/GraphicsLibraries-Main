@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-    
     def helperSelectedGalliumDrivers
         galliumDrivers = String.new
 
@@ -78,7 +73,7 @@ class Target < ISM::Software
 
         runMesonCommand(arguments:  "setup --wrap-mode=nofallback                                          \
                                     --reconfigure                                   \
-                                    #{@buildDirectoryNames["MainBuild"]}            \
+                                    #{buildPath}            \
                                     --prefix=/usr                                   \
                                     --buildtype=release                             \
                                     -Dplatforms=x11,wayland                         \

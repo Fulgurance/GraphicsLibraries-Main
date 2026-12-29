@@ -9,11 +9,6 @@ class Target < ISM::Software
         Disabled = "-Dx11=disabled"
     end
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -35,7 +30,7 @@ class Target < ISM::Software
                                     --buildtype=release     \
                                     -Dsystemd_user_dir=/tmp \
                                     -Dintrospection=#{gobjectIntrospectionMode} \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

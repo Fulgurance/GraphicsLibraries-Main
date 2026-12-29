@@ -6,11 +6,6 @@ class Target < ISM::Software
         Disabled = "-Dintel=disabled"
     end
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 

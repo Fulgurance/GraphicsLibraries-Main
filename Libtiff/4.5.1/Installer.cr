@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-    
     def configure
         super
 
@@ -12,7 +7,7 @@ class Target < ISM::Software
                                     -DCMAKE_INSTALL_PREFIX=/usr                             \
                                     -G                                                      \
                                     Ninja                                                   \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
     

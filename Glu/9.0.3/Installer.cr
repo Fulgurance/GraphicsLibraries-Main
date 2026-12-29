@@ -1,15 +1,10 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-    
     def configure
         super
 
         runMesonCommand(arguments:  "setup --wrap-mode=nofallback --reconfigure                    \
-                                    #{@buildDirectoryNames["MainBuild"]}    \
+                                    #{buildPath}    \
                                     --prefix=/usr                           \
                                     -Dgl_provider=gl                        \
                                     --buildtype=release",
