@@ -26,3 +26,5 @@ OPTIONS
         @NetworkingLibraries-Main:Libwebp>=1.6.0
     buildDependencies:
         @NetworkingLibraries-Main:Libwebp>=1.6.0
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild
